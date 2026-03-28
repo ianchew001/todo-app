@@ -31,7 +31,7 @@ export function TodoApp() {
       <header className="space-y-1">
         <h1 className="text-2xl font-semibold tracking-tight">Todos</h1>
         <p className="text-sm text-zinc-600 dark:text-zinc-400">
-          Stored in Convex — updates sync in real time.
+          This is my todo list
         </p>
       </header>
 
