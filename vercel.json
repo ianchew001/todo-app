@@ -1,0 +1,5 @@
+{
+  "env": {
+    "NEXT_PUBLIC_CONVEX_URL": "https://standing-chinchilla-939.convex.cloud"
+  }
+}
